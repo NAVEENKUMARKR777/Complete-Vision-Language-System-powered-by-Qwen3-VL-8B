@@ -1,0 +1,14 @@
+# Unified AI Assistant - Complete Vision-Language System
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+streamlit>=1.28.0
+requests>=2.31.0
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+pandas>=2.0.0
+plotly>=5.15.0
+
+# Note: tkinter usually comes with Python
+# If you get import errors, install python3-tk on Linux or reinstall Python on Windows
